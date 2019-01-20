@@ -16,4 +16,5 @@
 [Arduino Code](https://github.com/mrolarik/weather-station/blob/master/nodemcu-dht11-led-on-off-mqtt.ino)
 
 # Node-Red
-* ![Flow](https://github.com/mrolarik/weather-station/blob/master/weather-station/node-red-flow-01.jpg)
+* Flow
+![Flow](https://github.com/mrolarik/weather-station/blob/master/weather-station/node-red-flow-01.jpg)
