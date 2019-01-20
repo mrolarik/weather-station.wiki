@@ -13,4 +13,4 @@
 * DHT11: VCC --> 3V, Signal (Data Pin) --> D3, GND --> GND
 
 # Code
-[code](https://github.com/mrolarik/weather-station/blob/master/nodemcu-dht11-led-on-off-mqtt.ino)
+[Arduino Code](https://github.com/mrolarik/weather-station/blob/master/nodemcu-dht11-led-on-off-mqtt.ino)
